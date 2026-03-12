@@ -32,62 +32,53 @@ El proyecto utiliza una **arquitectura modular basada en features**, lo que perm
 
 ## 📁 Estructura del Proyecto
 
-TECH_SHOP/
-│
-├── public/ # Archivos públicos
-│ ├── img/ # Imágenes
-│ ├── videos/ # Videos
-│ └── robots.txt
-│
-├── src/
-│ │
-│ ├── features/ # Módulos por funcionalidad
-│ │ └── auth/ # Módulo de autenticación
-│ │ ├── Components/ # Componentes UI
-│ │ │ ├── Account.jsx
-│ │ │ ├── Favorite.jsx
-│ │ │ └── Shopping.jsx
-│ │ └── hooks/ # Lógica específica
-│ │ ├── useAccount.jsx
-│ │ └── useShopping.jsx
-│ │
-│ ├── layout/ # Estructura principal
-│ │ ├── components/
-│ │ │ ├── Header.jsx # Navegación
-│ │ │ ├── Content.jsx # Contenedor principal
-│ │ │ └── Footer.jsx # Pie de página
-│ │ └── hooks/
-│ │
-│ ├── view/ # Vistas y productos
-│ │ ├── components/
-│ │ │ ├── ProductCard.jsx # Tarjeta de producto
-│ │ │ └── OfferBanner.jsx # Banner de ofertas
-│ │ └── hooks/ # Hooks personalizados
-│ │ ├── useState.jsx
-│ │ ├── useEffect.jsx
-│ │ ├── useContext.jsx
-│ │ ├── useReducer.jsx
-│ │ ├── useMemo.jsx
-│ │ ├── useRef.jsx
-│ │ ├── useCallback.jsx
-│ │ ├── useFavorites.jsx # Gestión de favoritos
-│ │ └── useOnlineStatus.jsx # Estado de conexión
-│ │
-│ ├── shared/ # Recursos compartidos
-│ │ └── styles/
-│ │ └── Index.css # Estilos globales
-│ │
-│ ├── App.jsx # Componente principal
-│ ├── main.jsx # Punto de entrada
-│ └── routes.jsx # Configuración de rutas
-│
-├── .gitignore
-├── eslint.config.js
-├── index.html
-├── package.json
-├── README.md
-└── vite.config.js
-
+📁 TECH_SHOP/
+├─ 📁 public/
+│  ├─ 📁 img/
+│  ├─ 📁 videos/
+│  └─ 📄 robots.txt
+├─ 📁 src/
+│  ├─ 📁 features/
+│  │  └─ 📁 auth/
+│  │     ├─ 📁 Components/
+│  │     │  ├─ 📄 Account.jsx
+│  │     │  ├─ 📄 Favorite.jsx
+│  │     │  └─ 📄 Shopping.jsx
+│  │     └─ 📁 hooks/
+│  │        ├─ 📄 useAccount.jsx
+│  │        └─ 📄 useShopping.jsx
+│  ├─ 📁 layout/
+│  │  ├─ 📁 components/
+│  │  │  ├─ 📄 Header.jsx
+│  │  │  ├─ 📄 Content.jsx
+│  │  │  └─ 📄 Footer.jsx
+│  │  └─ 📁 hooks/
+│  ├─ 📁 view/
+│  │  ├─ 📁 components/
+│  │  │  ├─ 📄 ProductCard.jsx
+│  │  │  └─ 📄 OfferBanner.jsx
+│  │  └─ 📁 hooks/
+│  │     ├─ 📄 useState.jsx
+│  │     ├─ 📄 useEffect.jsx
+│  │     ├─ 📄 useContext.jsx
+│  │     ├─ 📄 useReducer.jsx
+│  │     ├─ 📄 useMemo.jsx
+│  │     ├─ 📄 useRef.jsx
+│  │     ├─ 📄 useCallback.jsx
+│  │     ├─ 📄 useFavorites.jsx
+│  │     └─ 📄 useOnlineStatus.jsx
+│  ├─ 📁 shared/
+│  │  └─ 📁 styles/
+│  │     └─ 📄 Index.css
+│  ├─ 📄 App.jsx
+│  ├─ 📄 main.jsx
+│  └─ 📄 routes.jsx
+├─ 📄 .gitignore
+├─ 📄 eslint.config.js
+├─ 📄 index.html
+├─ 📄 package.json
+├─ 📄 README.md
+└─ 📄 vite.config.js
 
 ---
 
