@@ -306,7 +306,7 @@ export const Content = () => {
               variant="contained"
               size="large"
               startIcon={<GitHubIcon />}
-              href="https://github.com/fauriorrego-create/Taller-3-Tienda-De-Autos"
+              href="https://github.com/axebielgalvis-a11y/taller_3.git"
               target="_blank"
               rel="noopener noreferrer"
               sx={{
